@@ -56,7 +56,7 @@ This visibility can assist analysts in identifying reconnaissance activity commo
 
 ## Findings
 
-The investigation confirmed that PowerShell launched `whoami.exe` under the user context `MELUU\[redacted]`.
+The investigation confirmed that PowerShell launched `whoami.exe` under the user context `[redacted host]\[redacted user]`.
 
 Process telemetry showed:
 
@@ -119,3 +119,6 @@ Correlating successful and failed logon events provides visibility into authenti
 Authentication activity correlated across successful logons (4624) and failed logons (4625). Statistical analysis was used to identify authentication patterns, account activity, and failed login attempts.
 
 ![Authentication Activity Analysis](screenshots/authentication-activity-hunt.png)
+
+
+Personal host and account identifiers are masked in the screenshots for privacy.
